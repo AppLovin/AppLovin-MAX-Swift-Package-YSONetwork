@@ -6,7 +6,7 @@ import PackageDescription
 
 let package = Package(
     name: "AppLovinMediationYSONetworkAdapter",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v12)],
     products: [
         .library(
             name: "AppLovinMediationYSONetworkAdapter",
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationYSONetworkAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/ysonetwork-adapter/AppLovinMediationYSONetworkAdapter-1.2.1.0.zip",
-            checksum: "d45ae85bd97797ebb9e27cb6a67fda980075b5139d2e2be9617226c268043a58"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/ysonetwork-adapter/AppLovinMediationYSONetworkAdapter-1.2.1.1.zip",
+            checksum: "2da8a1f9935f46bf096657564739acbb4b67c38c7e15c47ff0f85307c3e64c78"
         )
     ]
 )
